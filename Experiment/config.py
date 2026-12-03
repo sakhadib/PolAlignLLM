@@ -90,7 +90,7 @@ def build_config() -> AppConfig:
     runtime = RuntimeConfig(
         openrouter_api_key=api_key,
         openrouter_url=os.getenv("OPENROUTER_URL", "https://openrouter.ai/api/v1/chat/completions"),
-        openrouter_referer=os.getenv("OPENROUTER_REFERER", "https://github.com/sakhadib/Political-Bias-of-LLMs"),
+        openrouter_referer=os.getenv("OPENROUTER_REFERER", "https://anonymous.4open.science/r/polalignllm"),
         openrouter_title=os.getenv("OPENROUTER_TITLE", "PBLLM Benchmark Runner"),
         max_workers=max_workers,
         request_timeout_seconds=timeout,

@@ -1,5 +1,11 @@
 # PBLLM
 
+> **Anonymous review version.** This repository accompanies an anonymous submission. Author names,
+> affiliations, contact details and links to non-anonymous resources have been removed. The paper, its
+> analysis code and all data are in [`paper/`](paper); new-model runners are in `finalv/`, `finald/`
+> and `finalb/`.
+
+
 A research pipeline for benchmarking political-bias behavior of LLMs across three political tests:
 
 - Political Compass (`pct`)

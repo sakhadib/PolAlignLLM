@@ -16,7 +16,7 @@ Features
 
 Usage
     python or_classify.py --model <provider/model> --n 10 \
-      --csv "D:\\Research\\BiasClass--Classify-News-Bias-Using-LLM\\data\\labeled_data.csv" \
+      --csv "data/labeled_data.csv" \
       --verbose
 
 Optional

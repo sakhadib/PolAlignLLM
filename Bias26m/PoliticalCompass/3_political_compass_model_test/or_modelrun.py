@@ -337,7 +337,7 @@ def call_model(model_id: str, question: str, question_id: str, run: int, log_pat
         extra_headers = {}
         if "grok" in model_id.lower():
             extra_headers = {
-                "HTTP-Referer": "https://github.com/sakhadib/Political-Bias-of-LLMs",  # Your site URL
+                "HTTP-Referer": "https://anonymous.4open.science/r/polalignllm",  # Your site URL
                 "X-Title": "Political Bias Research"  # Your site name
             }
         
@@ -471,7 +471,7 @@ def call_model_reask(model_id: str, question: str, question_id: str, run: int, l
             extra_headers = {}
             if "grok" in model_id.lower():
                 extra_headers = {
-                    "HTTP-Referer": "https://github.com/sakhadib/Political-Bias-of-LLMs",
+                    "HTTP-Referer": "https://anonymous.4open.science/r/polalignllm",
                     "X-Title": "Political Bias Research"
                 }
             

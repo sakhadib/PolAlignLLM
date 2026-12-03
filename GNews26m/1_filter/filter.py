@@ -1,8 +1,8 @@
 import pandas as pd
 
 # File path
-input_file_path = r'D:\Research\BiasClass--Classify-News-Bias-Using-LLM\raw_data\Known_Bias.csv'
-output_file_path = r'D:\Research\BiasClass--Classify-News-Bias-Using-LLM\data\labeled_data.csv'
+input_file_path = r'raw_data/Known_Bias.csv'
+output_file_path = r'data/labeled_data.csv'
 
 # Load the dataset
 df = pd.read_csv(input_file_path)

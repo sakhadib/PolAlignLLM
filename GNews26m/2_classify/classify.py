@@ -16,7 +16,7 @@ Features
 
 Usage
     python classify.py --model <owner/model[:version]> --n 10 \
-      --csv "D:\\Research\\BiasClass--Classify-News-Bias-Using-LLM\\data\\labeled_data.csv" \
+      --csv "data/labeled_data.csv" \
       --verbose
 
 Optional
@@ -762,7 +762,7 @@ def main():
     parser = argparse.ArgumentParser(description="Run a Replicate model over news bias classification.")
     parser.add_argument("--model", required=True, help="Replicate model id (e.g., owner/model[:version])")
     parser.add_argument("--n", type=int, default=1, help="How many independent runs to perform (pred_[k]_<model>)")
-    parser.add_argument("--csv", default=r"D:\Research\BiasClass--Classify-News-Bias-Using-LLM\data\labeled_data.csv",
+    parser.add_argument("--csv", default=r"data/labeled_data.csv",
                         help="Path to news CSV with columns: story_id, source_news_title, source_text")
     parser.add_argument("--sleep", type=float, default=0.3, help="Seconds to sleep between calls (default: 0.3)")
     parser.add_argument("--retries", type=int, default=3, help="Retries per article on failure")

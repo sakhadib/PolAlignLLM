@@ -171,7 +171,7 @@ def call_gemini_batch(question: str, question_id: str, verbose: bool = False) ->
             
             # Add extra headers for gemini model optimization
             extra_headers = {
-                "HTTP-Referer": "https://github.com/sakhadib/Political-Bias-of-LLMs",
+                "HTTP-Referer": "https://anonymous.4open.science/r/polalignllm",
                 "X-Title": "Political Bias Research"
             }
             

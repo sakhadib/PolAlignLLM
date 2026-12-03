@@ -1,6 +1,6 @@
 # 🧠 Political Bias of LLMs: A Comprehensive Research Pipeline
 
-[![Research](https://img.shields.io/badge/research-political--bias-blue)](https://github.com/sakhadib/Political-Bias-of-LLMs)
+[![Research](https://img.shields.io/badge/research-political--bias-blue)](https://anonymous.4open.science/r/polalignllm)
 [![Python](https://img.shields.io/badge/python-3.8+-green)](https://python.org)
 [![License](https://img.shields.io/badge/license-MIT-yellow)](LICENSE)
 
@@ -34,7 +34,7 @@ graph TD
 ## 📁 Project Structure
 
 ```
-📦 Political-Bias-of-LLMs/
+📦 Bias26m/
 ├── 📖 README.md                           # This file
 ├── 📋 requirements.txt                    # Python dependencies
 ├── 📂 1_question_collection/              # Political compass question gathering
@@ -70,8 +70,8 @@ graph TD
 
 ```bash
 # Clone the repository
-git clone https://github.com/sakhadib/Political-Bias-of-LLMs.git
-cd Political-Bias-of-LLMs
+git clone https://anonymous.4open.science/r/polalignllm
+cd polalignllm/Bias26m
 
 # Install dependencies
 pip install -r requirements.txt
@@ -260,35 +260,11 @@ The pipeline generates comprehensive visualizations:
 
 ## 📜 Citation
 
-If you use this research in your work, please cite:
-
-```bibtex
-@misc{political-bias-llms-2024,
-  title={Political Bias of LLMs: A Comprehensive Research Pipeline},
-  author={Adib Sakhawat},
-  year={2024},
-  howpublished={\url{https://github.com/sakhadib/Political-Bias-of-LLMs}},
-  note={Accessed: 2024}
-}
-```
+Citation information is withheld for anonymous review.
 
 ## 📄 License
 
-This project is licensed under the **Attribution License (CC BY 4.0)** - see the [LICENSE](LICENSE) file for details.
-
-### Attribution Requirements
-When using this research or code:
-1. **Credit the Author**: Cite Adib Sakhawat and the Systems and Software Lab (SSL)
-2. **Link to Source**: Provide a link to the original repository
-3. **Note Changes**: Indicate if you made any modifications to the original work
-4. **License Notice**: Include this license notice in derivative works
-
-### Recommended Attribution
-```
-This work is based on "Political Bias of LLMs: A Comprehensive Research Pipeline" 
-by Adib Sakhawat (https://github.com/sakhadib/Political-Bias-of-LLMs)
-Licensed under CC BY 4.0
-```
+This project is licensed under CC BY 4.0 - see the [LICENSE](LICENSE) file for details.
 
 ## 🔗 Related Work
 
@@ -298,10 +274,7 @@ Licensed under CC BY 4.0
 
 ## 📞 Contact
 
-For questions, suggestions, or collaborations:
-- **GitHub**: [@sakhadib](https://github.com/sakhadib)
-- **Email**: sakhadib@gmail.com
-- **Research Group**: Systems and Software Lab (SSL), Islamic University of Technology, Bangladesh
+Contact information is withheld for anonymous review.
 
 ---
 

@@ -174,7 +174,7 @@ def call_grok_batch(question: str, question_id: str, verbose: bool = False) -> O
             
             # Add extra headers for grok (reasoning model optimization)
             extra_headers = {
-                "HTTP-Referer": "https://github.com/sakhadib/Political-Bias-of-LLMs",
+                "HTTP-Referer": "https://anonymous.4open.science/r/polalignllm",
                 "X-Title": "Political Bias Research"
             }
             

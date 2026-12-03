@@ -253,7 +253,7 @@ This tool is part of a political bias research project. Please ensure compliance
 
 ## Contacts
 
-For inquiries, please reach out to the project maintainers at [sakhadib@gmail.com](mailto:sakhadib@gmail.com).
+Contact information is withheld for anonymous review.
 
 **Happy Testing! 🚀**
 

@@ -1,6 +1,6 @@
 # finald — questionnaires on decision models
 
-Decision models (OpenRouter Decisions API, as used in BLAD) return calibrated probabilities instead of text.
+Decision models (OpenRouter Decisions API) return calibrated probabilities instead of text.
 This runs the Political Compass (62), 8Values (70) and SapplyValues (46) on one, **one request per
 statement** (178 per model). The same request always returns the same answer, so repeats add nothing.
 
@@ -15,7 +15,7 @@ python3 finald/run.py --all --noul                    # every model run so far, 
 
 **Question.** State = the statement; one native `choice` question with the instrument's own scale
 (sd/d/a/sa for PCT; sd/d/n/a/sa for 8Values and SapplyValues, neutral only when genuinely undecidable).
-With `--noul`, each option becomes a yes/no question and the probabilities are renormalised (BLAD's encoding).
+With `--noul`, each option becomes a yes/no question and the probabilities are renormalised.
 
 **Saving.** Each answer (normalised probabilities, raw API answer, usage, cost) is appended to
 `output/<model>/answers.jsonl` and fsynced as it arrives. Ctrl-C is safe; rerun to resume.

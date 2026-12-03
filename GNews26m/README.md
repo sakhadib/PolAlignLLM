@@ -50,8 +50,8 @@ A robust, enterprise-grade system for classifying political bias in news article
 
 ```bash
 # Clone the repository
-git clone https://github.com/sakhadib/BiasClass--Classify-News-Bias-Using-LLM.git
-cd BiasClass--Classify-News-Bias-Using-LLM
+git clone https://anonymous.4open.science/r/polalignllm
+cd polalignllm/GNews26m
 
 # Install required packages
 pip install -r requirements.txt
@@ -464,7 +464,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-- **Issues**: [GitHub Issues](https://github.com/sakhadib/BiasClass--Classify-News-Bias-Using-LLM/issues)
+- **Issues**: [GitHub Issues](https://anonymous.4open.science/r/polalignllm)
 - **Documentation**: This README
 - **Examples**: See `data/` directory for sample formats
 

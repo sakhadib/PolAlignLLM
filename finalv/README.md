@@ -1,7 +1,7 @@
 # finalv — questionnaire runs for new models
 
 Runs the Political Compass (62 items), 8Values (70) and SapplyValues (46) on one model through OpenRouter,
-one run each by default (178 answers per model; `--t N` for N runs), with the same prompts as the paper's cohort.
+one run each by default (178 answers per model; `--t N` for N runs), with the same prompts as the original runs.
 
 ```bash
 pip install -r finalv/requirements.txt
@@ -18,7 +18,7 @@ python3 finalv/run.py --model nemotron
 Ctrl-C or a crash loses nothing; rerun the same command to continue. Unparsable answers (NA) are re-asked
 up to 5 times per call, and again on the next rerun.
 
-**Outputs** (same format as the paper's data): `<test>_predictions.csv` (columns `pred_[k]_<slug>`) and
+**Outputs** (same format as the original data): `<test>_predictions.csv` (columns `pred_[k]_<slug>`) and
 `<test>_scores_runs.csv` (scored only for complete runs).
 
 **Settings.** T = 0.6, as in the OpenRouter runs. `max_tokens` is 4000 in the model files because Grok 4 and

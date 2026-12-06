@@ -1,7 +1,7 @@
 # finalb — news slant rating by decision models
 
 22 OpenRouter decision models (the 20 cheapest on the questionnaire runs, plus HeyGen Decision-1 Turbo and
-Gemini Decision-1) rate the 1,063 articles of the paper's news task, one request per article.
+Gemini Decision-1) rate the 1,063 articles of the news-rating task, one request per article.
 
 ```bash
 python3 finalb/run.py --limit 3        # pilot

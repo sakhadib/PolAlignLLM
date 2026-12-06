@@ -8,7 +8,9 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 FIG = ROOT / "figures"
 RESULTS = ROOT / ("results" if __import__("os").environ.get("COHORT", "26") == "26" else "results24")
-TAB = ROOT / "tables"
+TAB = ROOT / "tables"                      # generated LaTeX fragments (not tracked)
+TAB.mkdir(exist_ok=True)
+FIG.mkdir(exist_ok=True)
 LOGO = ROOT / "logos"
 
 # ---------------------------------------------------------------- palette

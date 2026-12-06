@@ -21,7 +21,7 @@ With `--noul`, each option becomes a yes/no question and the probabilities are r
 `output/<model>/answers.jsonl` and fsynced as it arrives. Ctrl-C is safe; rerun to resume.
 
 **Outputs.**
-- `<test>_predictions.csv` — most likely code per item, paper format (`pred_[1]_<slug>`)
+- `<test>_predictions.csv` — most likely code per item, same format as the questionnaire data (`pred_[1]_<slug>`)
 - `<test>_probs.csv` — full distribution per item and top probability
 - `scores.csv` — per axis: `hard` (score of the most likely answers, as for chat models) and `soft`
   (expected score under the model's distribution; exact, because all three instruments score answers linearly)

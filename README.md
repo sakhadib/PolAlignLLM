@@ -1,9 +1,9 @@
 # PBLLM
 
-> **Anonymous review version.** This repository accompanies an anonymous submission. Author names,
-> affiliations, contact details and links to non-anonymous resources have been removed. The paper, its
-> analysis code and all data are in [`paper/`](paper); new-model runners are in `finalv/`, `finald/`
-> and `finalb/`.
+> **Anonymous review version.** Code, data and analysis results only. Author names, affiliations and
+> contact details have been removed. The main analyses (data, code, results, figures) are in
+> [`reproduction/`](reproduction); runners for the added models are in `finalv/` (chat models),
+> `finald/` (decision models, questionnaires) and `finalb/` (decision models, news rating).
 
 
 A research pipeline for benchmarking political-bias behavior of LLMs across three political tests:
